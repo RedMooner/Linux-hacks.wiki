@@ -27,7 +27,9 @@
 
 * **Typora** - is a text editor with simplified formatting that allows you to create and edit Markdown files for web development and other purposes.
 
-* V**isual Studio Code** - is an integrated development environment that provides opportunities for writing, debugging and testing software in various programming languages.
+* **Visual Studio Code** - is an integrated development environment that provides opportunities for writing, debugging and testing software in various programming languages.
+
+* **XAMPP** - local server [How to install](https://github.com/RedMooner/Linux-hacks/wiki/Installing-a-local-server-(replacing-OpenServer))
 
 ## Exstenstions
 
