@@ -23,3 +23,6 @@ Here are its main options:
 Run the graphical panel: `sudo /opt/lampp/manager-linux-x64.run`
 
 Deployment: All web server files are located in the `/opt/lampp/htdocs/ directory.`
+
+![image](https://github.com/RedMooner/Linux-hacks/assets/47520961/93f3d826-4469-4a66-b1c1-3b7d5e9467d9)
+
