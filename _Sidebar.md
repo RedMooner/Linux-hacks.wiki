@@ -4,4 +4,4 @@
     * [XAMPP Installing a local server (replacing OpenServer)](https://github.com/RedMooner/Linux-hacks/wiki/Installing-a-local-server-(replacing-OpenServer))
 
 ## Terminal (Bash)
-* 
+* [Bash prompt string (ru)](https://github.com/RedMooner/Linux-hacks/wiki/Bash-prompt-string-(ru))
