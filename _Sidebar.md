@@ -5,3 +5,4 @@
 
 ## Terminal (Bash)
 * [Bash prompt string (ru)](https://github.com/RedMooner/Linux-hacks/wiki/Bash-prompt-string-(ru))
+* [Most popular commands list](https://github.com/RedMooner/Linux-hacks/wiki/Most-poupular-commands-list-(ru))
