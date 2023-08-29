@@ -1,5 +1,8 @@
 # Welcome to the Linux-hacks wiki!
 Linux is a computer operating system originally developed by Linus Torvalds in 1991. Linux is open source software with public source code, which allows users to freely study, modify and distribute it.
+# Generic
+*  [Как востановить загрузчик windows](https://github.com/RedMooner/Linux-hacks/wiki/List-of-software-I-use)
+
 # Linux Fedora
 ## Software
 * [List of software I use](https://github.com/RedMooner/Linux-hacks/wiki/List-of-software-I-use)
